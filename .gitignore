@@ -1,0 +1,5 @@
+/build/
+/results/*
+!/results/.gitkeep
+gmon.out
+__pycache__/
